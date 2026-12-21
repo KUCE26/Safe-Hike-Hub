@@ -1,0 +1,42 @@
+/* 북한산 안심 산행 허브(Safe-Hike Hub) 사이트 전용 스타일 (공통 양식은 dash.css v4.1.0 — 그 파일은 고치지 않아요).
+   색은 dash.css 토큰과 아래 :root 토큰으로만 써요.
+   쪽 구성: 대시보드(index.html, body.sh-home) · 시뮬레이션(simulation.html — 앱이라 이 파일을 쓰지 않아요). */
+:root {
+  /* 시뮬레이션 미리보기 꼬리표 (Right Guard site.css · KUCE26 portal.css 와 같은 값) */
+  --demo-pill: rgba(10, 10, 12, .85);
+  --demo-pill-ink: #f5f5f7;
+}
+
+/* ── 큰 제목: 좁은 화면에서는 영문 꼬리를 통째로 다음 줄로 ── */
+.hero-title .en { display: inline-block; }
+
+/* ── 대시보드 ── */
+.gold-card .team { font-size: 11px; line-height: 1.6; color: var(--ink-3); }
+.gold-card .team b { font-weight: 600; color: var(--ink); }
+.pcard .tk { width: 24px; height: 24px; border: 1.5px solid var(--icon); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 12px; font-weight: 700; line-height: 1; color: var(--gold-hi); }
+.pcard .tt { margin-top: 6px; }
+.acts { display: flex; flex-wrap: wrap; gap: 6px; }
+.btn-link.ghost { background: transparent; color: var(--ink-2); }
+.btn-link.ghost:hover { color: var(--ink); border-color: var(--line-3); }
+.made { margin: 18px 0 0; font-size: 11.5px; color: var(--ink-4); text-align: center; }
+
+/* 가운데 미리보기: 시뮬레이션 화면 · 설명 · 포스터 */
+.col-c .view { display: flex; flex-direction: column; gap: 10px; }
+.col-c .view .cap { font-size: 11px; color: var(--ink-4); }
+.col-c .view .para { margin: 0; font-size: 13px; line-height: 1.7; color: var(--ink-2); }
+.shot, .demo { position: relative; aspect-ratio: 2 / 1; border: 1px solid var(--well-line); border-radius: var(--r-s); overflow: hidden; background: var(--well-2); }
+.shot img, .demo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.demo iframe { position: absolute; left: 0; top: 0; width: 200%; height: 200%; border: 0; transform: scale(.5); transform-origin: 0 0; pointer-events: none; }
+.demo-pill { position: absolute; left: 10px; top: 10px; padding: 4px 11px 4px 9px; background: var(--demo-pill); border: 1px solid var(--gold); border-radius: 999px; display: flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 700; color: var(--demo-pill-ink); }
+.demo-pill i { width: 7px; height: 7px; border-radius: 50%; background: var(--gold-hi); }
+.demo.live .demo-pill i { animation: demo-pulse 1.6s ease-in-out infinite; }
+@keyframes demo-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .demo.live .demo-pill i { animation: none; } }
+.doc-list { display: flex; flex-direction: column; }
+.doc-list div { display: flex; align-items: baseline; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--well-2-line); font-size: 12px; }
+.doc-list div:last-child { border-bottom: 0; }
+.doc-list .n { flex: none; width: 1.6em; font-family: var(--serif); font-weight: 700; color: var(--gold-hi); }
+.doc-list .t { font-weight: 600; color: var(--ink); }
+/* 포스터는 가로판이라 그림을 위에, 절 목록을 아래에 */
+.poster-wide { display: flex; flex-direction: column; gap: 12px; }
+.poster-wide img { display: block; width: 100%; height: auto; border: 1px solid var(--well-line); border-radius: var(--r-s); background: var(--well-2); }

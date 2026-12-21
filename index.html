@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>북한산 안심 산행 허브 · Safe-Hike Hub</title>
+  <meta name="description" content="정릉 등산로 아래 빈 카페를 북한산에서 길을 잃은 등산객을 찾는 허브로 바꾸는 팀 BMI의 설계예요. 3D 시뮬레이션(자동 시연 · 관제실 · 가상 사고 1,000건 결과)과 포스터를 모았어요.">
+  <meta name="theme-color" content="#72081f">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap">
+  <link rel="stylesheet" href="assets/dash.css?v=1">
+  <link rel="stylesheet" href="assets/site.css?v=1">
+  <script src="assets/home.js?v=1" defer></script>
+</head>
+<body class="sh-home">
+  <header class="dash-top">
+    <div class="dash-top-in">
+      <div class="brand-wrap">
+        <a class="brand" href="/">
+          <img src="assets/img/ku-emblem.png" width="180" height="240" alt="고려대학교 교표">
+          <span class="brand-text">
+            <span class="brand-name">KUCE26</span>
+            <span class="brand-sub">박주언 · 고려대학교 차세대통신학과</span>
+          </span>
+        </a>
+        <span class="top-badge">수업 팀 프로젝트</span>
+      </div>
+      <nav class="top-nav" aria-label="메뉴">
+        <a href="index.html" aria-current="page">대시보드</a>
+        <a href="simulation.html">자동 시연</a>
+        <a href="simulation.html#room">관제실</a>
+        <a href="simulation.html#results">결과</a>
+      </nav>
+      <a class="top-btn" href="/">← KUCE26 홈</a>
+    </div>
+  </header>
+
+  <main class="dash-main" id="home">
+    <nav class="crumbs" aria-label="위치"><a href="/">KUCE26</a> &nbsp;›&nbsp; <a href="/team.html">팀 프로젝트</a> &nbsp;›&nbsp; 북한산 안심 산행 허브</nav>
+    <h1 class="hero-title">북한산 안심 산행 허브&ensp;<span class="en">SAFE-HIKE HUB</span></h1>
+    <p class="hero-lead">정릉 등산로 아래 빈 카페를 북한산에서 길을 잃은 등산객을 찾는 허브로 바꾸는 설계와, 그 허브를 돌려 보는 3D 시뮬레이션을 모았어요.</p>
+    <div class="hero-rule" aria-hidden="true">
+      <svg width="92" height="16" viewBox="0 0 92 16" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M1 8h14c3 0 3-6 6-6s3 12 6 12 3-12 6-12 3 12 6 12 3-12 6-12 3 12 6 12 3-12 6-12 3 6 6 6h14"></path></svg>
+    </div>
+
+    <div class="cols">
+      <!-- 왼쪽: 프로젝트 · 경보 규칙 · 수치 -->
+      <div class="col col-l">
+        <section class="gold-card" aria-label="프로젝트 소개">
+          <i class="wire pr" aria-hidden="true"></i>
+          <div class="gc-head">
+            <span class="gc-title">Bukhansan Safe-Hike Hub</span>
+            <span class="gc-sub">An Opt-in Tracking Tag, LTE-M and a Thermal Drone That Find Lost Hikers</span>
+          </div>
+          <p>가입한 등산객만 태그를 빌려 위치를 보내고, 등산로에는 카메라를 두지 않아요.</p>
+          <p class="team"><b>Team BMI</b> (Bukhansan-Missing Intelligence) · Taemin Kim · Jueon Park · Euijin Woo · Junho Choi</p>
+          <div class="pills"><span class="pill">수업 조별 프로젝트</span><span class="pill">LTE-M</span><span class="pill">열화상 드론</span><span class="pill">3D 디지털 트윈</span></div>
+        </section>
+        <h2 class="sec" id="rules-h">ALERT RULES (허브 경보 규칙)</h2>
+        <section class="panel log grow" aria-labelledby="rules-h">
+          <i class="wire pr" aria-hidden="true"></i>
+          <ol class="timeline">
+            <li><span class="d">이탈</span><span class="e">코스 이탈 30 m 초과 3분</span></li>
+            <li><span class="d">정지</span><span class="e">15분 넘게 정지</span></li>
+            <li><span class="d">충격</span><span class="e">추락 충격 (자이로)</span></li>
+            <li><span class="d">무응답</span><span class="e">5분 무응답 → 드론</span></li>
+            <li><span class="d">위험</span><span class="e">위험 확인 → 119에 전체 데이터</span></li>
+          </ol>
+        </section>
+        <section class="totals" aria-label="프로젝트 수치">
+          <i class="wire pr b" aria-hidden="true"></i>
+          <div><span class="k">허브 공간</span><span class="v">9.5×14.5 m</span></div>
+          <div><span class="k">가상 사고</span><span class="v">1,000건</span></div>
+          <div><span class="k">30분 안 신고</span><span class="v">99.6%</span></div>
+        </section>
+      </div>
+
+      <!-- 가운데: 고른 줄의 미리보기 · 작동 순서 -->
+      <div class="col col-c">
+        <i class="wire bus" aria-hidden="true"></i>
+        <h2 class="sec first" id="featured">FEATURED: <span id="feat-title" aria-live="polite">자동 시연 · 회원 한 명의 낙상 구조</span></h2>
+        <section class="panel grow" aria-labelledby="featured">
+          <i class="wire pl" aria-hidden="true"></i>
+          <i class="wire pr" aria-hidden="true"></i>
+          <div class="well" id="feat-view">
+            <div class="demo"><img src="assets/img/sim-demo.webp" width="960" height="480" alt="북한산 정릉 쪽 3D 지형 위의 탐방로와 회원 태그 점, 안심 산행 허브 위치"><span class="demo-pill"><i aria-hidden="true"></i>시연 화면</span></div>
+          </div>
+          <div class="panel-foot">
+            <span id="feat-tags">3D 디지털 트윈 • 정릉 탐방로 • 태그 · LTE-M · 열화상 드론</span>
+            <span class="acts" id="feat-action"><a class="btn-link ghost" href="simulation.html#room">관제실</a><a class="btn-link ghost" href="simulation.html#results">결과</a><a class="btn-link" href="simulation.html">시뮬레이션 열기 →</a></span>
+          </div>
+        </section>
+        <h2 class="sec" id="how-h">HOW IT WORKS (대응 단계)</h2>
+        <div class="pcards" role="list" aria-labelledby="how-h">
+          <i class="wire pl b" aria-hidden="true"></i>
+          <i class="wire pr b" aria-hidden="true"></i>
+          <div class="pcard" role="listitem"><span class="tk" aria-hidden="true">1</span><span class="tt">경보</span><span class="st">코스를 벗어나거나 오래 멈추거나 넘어지면 허브에 경보가 떠요</span></div>
+          <div class="pcard" role="listitem"><span class="tk" aria-hidden="true">2</span><span class="tt">전화</span><span class="st">등록한 번호로 전화해요</span></div>
+          <div class="pcard" role="listitem"><span class="tk" aria-hidden="true">3</span><span class="tt">드론</span><span class="st">응답이 없으면 열화상 드론이 마지막 위치로 가요</span></div>
+          <div class="pcard" role="listitem"><span class="tk" aria-hidden="true">4</span><span class="tt">119</span><span class="st">위험하면 모든 정보를 119에 한 번에 넘겨요</span></div>
+        </div>
+      </div>
+
+      <!-- 오른쪽: 목차(누르면 가운데 · 아래가 바뀜) · 세부 -->
+      <div class="col col-r">
+        <i class="wire bus" aria-hidden="true"></i>
+        <h2 class="sec first tight" id="toc-h">CONTENTS (목차)</h2>
+        <p class="note">줄을 누르면 미리보기와 세부가 바뀌어요</p>
+        <div class="rows" id="toc-rows" role="group" aria-labelledby="toc-h">
+          <i class="wire pl" aria-hidden="true"></i>
+          <button class="row" type="button" data-i="0" aria-pressed="false"><span class="tx"><span class="tt">안심 산행 허브란?</span><span class="st">설계 소개 · 장비 · 공간</span></span><span class="no">01</span></button>
+          <button class="row" type="button" data-i="1" aria-pressed="true"><span class="tx"><span class="tt">자동 시연</span><span class="st">회원 한 명의 낙상과 구조</span></span><span class="no">02</span></button>
+          <button class="row" type="button" data-i="2" aria-pressed="false"><span class="tx"><span class="tt">관제실</span><span class="st">회원 보기 · 직접 사고 일으키기</span></span><span class="no">03</span></button>
+          <button class="row" type="button" data-i="3" aria-pressed="false"><span class="tx"><span class="tt">결과 · 가상 사고 1,000건</span><span class="st">허브가 있을 때 vs 없을 때</span></span><span class="no">04</span></button>
+          <button class="row" type="button" data-i="4" aria-pressed="false"><span class="tx"><span class="tt">포스터</span><span class="st">A1 가로 · PDF 받기</span></span><span class="no">05</span></button>
+        </div>
+        <h2 class="sec" id="detail-head">MODES (시뮬레이션 모드)</h2>
+        <section class="side grow" aria-labelledby="detail-head">
+          <i class="wire pl b" aria-hidden="true"></i>
+          <div class="kv-list" id="detail-rows">
+            <div class="kv"><div class="kv-line"><span class="k">자동 시연</span><b class="v">처음 열면 재생</b></div><div class="kv-hair"></div></div>
+            <div class="kv"><div class="kv-line"><span class="k">관제실</span><b class="v">회원 보기 · 사고 일으키기</b></div><div class="kv-hair"></div></div>
+            <div class="kv"><div class="kv-line"><span class="k">결과</span><b class="v">가상 사고 1,000건 비교</b></div><div class="kv-hair"></div></div>
+            <div class="kv"><div class="kv-line"><span class="k">허브 안에서 보기</span><b class="v">관제실 안을 둘러보기</b></div><div class="kv-hair"></div></div>
+          </div>
+          <p class="side-foot"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 13 13"><path d="M6.5.6l1.8 3.8 4.1.5-3 2.9.8 4.1-3.7-2-3.7 2 .8-4.1-3-2.9 4.1-.5z"></path></svg><span id="detail-foot">주소에 # 없이 열면 자동 시연부터 재생돼요 · 오른쪽 위에서 English로 바꿀 수 있어요</span></p>
+        </section>
+      </div>
+    </div>
+    <p class="made">시뮬레이션과 포스터의 그림 일부는 Claude로 만들었고, 포스터에 그렇게 표기했어요.</p>
+  </main>
+</body>
+</html>
