@@ -1,4 +1,4 @@
-/* 북한산 안심 산행 허브(Safe-Hike Hub) 사이트 전용 스타일 (공통 양식은 dash.css v4.1.0 — 그 파일은 고치지 않아요).
+/* 북한산 안심 산행 허브(Safe-Hike Hub) 사이트 전용 스타일 (공통 양식은 dash.css v4.2.0 — 그 파일은 고치지 않아요).
    색은 dash.css 토큰과 아래 :root 토큰으로만 써요.
    쪽 구성: 대시보드(index.html, body.sh-home) · 시뮬레이션(simulation.html — 앱이라 이 파일을 쓰지 않아요). */
 :root {
