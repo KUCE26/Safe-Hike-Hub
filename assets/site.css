@@ -40,3 +40,5 @@
 /* 포스터는 가로판이라 그림을 위에, 절 목록을 아래에 */
 .poster-wide { display: flex; flex-direction: column; gap: 12px; }
 .poster-wide img { display: block; width: 100%; height: auto; border: 1px solid var(--well-line); border-radius: var(--r-s); background: var(--well-2); }
+.qr { display: flex; align-items: center; gap: 12px; font-size: 12px; line-height: 1.6; color: var(--ink-3); }
+.qr img { flex: none; width: 64px; height: 64px; border-radius: var(--r-s); }

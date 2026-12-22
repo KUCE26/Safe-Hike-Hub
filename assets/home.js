@@ -50,8 +50,9 @@
       foot: '사고가 난 순간부터 119가 정확한 위치를 받기까지 걸린 시간이에요 · 시뮬레이션 결과예요'
     },
     {
-      feat: '포스터 · A1 가로',
+      feat: '포스터 발표 · 팀 BMI',
       view: 'poster', img: 'assets/img/poster.jpg', alt: '북한산 Safe-Hike Hub 포스터(A1 가로): 소개 · 결과(세 구역 평면도) · 방법(참여 · 시스템 · 경보 규칙 · 허브 3D 모형) · 결론(시뮬레이션) · 참고 문헌',
+      para: '정릉 등산로 아래 빈 카페를 북한산에서 길을 잃은 등산객을 찾는 허브로 바꾸는 설계를 A1 포스터 한 장으로 정리했어요. 셔틀 베이 · 관제실 · 드론 데크 세 구역의 평면도와 모의 실험 결과를 담았어요. 가상 사고 1,000건 가운데 스스로 도움을 요청하지 못하는 회원의 경우, 119가 위치를 알기까지 걸린 시간(중간값)이 허브가 있으면 10.0분, 없으면 7.2시간이었어요.',
       list: [['01', '소개 · 왜 북한산인가 · 목적'], ['02', '결과 · 세 구역 평면도'], ['03', '방법 · 참여 · 시스템 · 경보 규칙 · 허브 3D 모형'], ['04', '결론 · 시뮬레이션 · 효과 근거'], ['05', '참고 문헌']],
       tags: '팀 BMI 포스터 발표 • 2026-12',
       links: [['files/bmi-safe-hike-hub-poster.pdf', 'PDF 받기 · 5.5MB', '', '북한산 Safe-Hike Hub 포스터.pdf']],
@@ -102,10 +103,12 @@
       return '<div class="view">' + g.paras.map(function (p) { return '<p class="para">' + esc(p) + '</p>'; }).join('') +
         '<span class="cap">' + esc(g.cap) + '</span>' + docList(g.list) + '</div>';
     },
-    /* 포스터: 가로 포스터를 위에, 절 목록을 아래에 */
+    /* 포스터: 가로 포스터를 위에, 발표 설명 · QR · 절 목록을 아래에 */
     poster: function (g) {
       return '<div class="poster-wide"><img src="' + esc(g.img) + '" width="1200" height="847" alt="' + esc(g.alt) + '">' +
-        '<div class="view"><span class="cap">포스터 구성</span>' + docList(g.list) + '</div></div>';
+        '<div class="view"><p class="para">' + esc(g.para) + '</p>' +
+        '<div class="qr"><img src="assets/img/qr-simulation.png" width="64" height="64" alt="3D 시뮬레이션 QR 코드(포스터에 인쇄된 것)"><span>포스터에 인쇄된 QR이에요. 휴대폰으로 찍으면 3D 시뮬레이션이 열려요.</span></div>' +
+        '<span class="cap">포스터 구성</span>' + docList(g.list) + '</div></div>';
     }
   };
 
